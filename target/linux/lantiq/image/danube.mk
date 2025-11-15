@@ -223,3 +223,18 @@ define Device/siemens_gigaset-sx76x
   DEFAULT := n
 endef
 TARGET_DEVICES += siemens_gigaset-sx76x
+
+define Device/sphairon_iad-wlan-3231
+  DEVICE_VENDOR := Sphairon
+  DEVICE_MODEL := IAD WLAN 3231
+  IMAGE_SIZE := 7680k
+  SOC := danube
+  DEVICE_PACKAGES := kmod-usb-dwc2 \
+	kmod-ltq-adsl-danube-mei kmod-ltq-adsl-danube \
+	kmod-ltq-adsl-danube-fw-b kmod-ltq-atm-danube \
+	ltq-adsl-app ppp-mod-pppoe \
+	kmod-ath5k wpad-basic-mbedtls
+  SUPPORTED_DEVICES += IADWLAN3231
+  DEFAULT := n
+endef
+TARGET_DEVICES += sphairon_iad-wlan-3231

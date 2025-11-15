@@ -188,6 +188,19 @@ define U-Boot/gigasx76x_nor
   BUILD_DEVICES:=siemens_gigaset-sx76x
 endef
 
+define U-Boot/iad_wlan_3231_ram
+  NAME:=Sphairon IAD WLAN 3231 (RAM)
+  BUILD_SUBTARGET:=xway
+  BUILD_DEVICES:=sphairon_iad-wlan-3231
+  DDR_SETTINGS:=board/sphairon/iad_wlan_3231/ddr_settings.h
+endef
+
+define U-Boot/iad_wlan_3231_nor
+  NAME:=Sphairon IAD WLAN 3231 (NOR)
+  BUILD_SUBTARGET:=xway
+  BUILD_DEVICES:=sphairon_iad-wlan-3231
+endef
+
 define U-Boot/acmp252_ram
   NAME:=AudioCodes MP-252 (RAM)
   BUILD_SUBTARGET:=xway
@@ -343,6 +356,7 @@ UBOOT_TARGETS:= \
 	arv8539pw22_brn arv8539pw22_nor arv8539pw22_ram \
 	bthomehubv5a_ram \
 	gigasx76x_ram gigasx76x_nor \
+	iad_wlan_3231_ram iad_wlan_3231_nor \
 	acmp252_ram acmp252_nor \
 	easy50712_ram easy50712_nor easy50712_norspl \
 	easy80920_ram easy80920_nor easy80920_norspl easy80920_sfspl \
